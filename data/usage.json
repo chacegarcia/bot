@@ -1,0 +1,501 @@
+{
+  "totals": {
+    "input_tokens": 84642,
+    "output_tokens": 48659,
+    "total_tokens": 133301,
+    "estimated_cost_usd": 0.036299,
+    "api_calls": 49
+  },
+  "tasks": [
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0549ee7b476b54660069b4c73a1f8081949ccffbdf57eb6a5b",
+      "input_tokens": 170,
+      "output_tokens": 351,
+      "total_tokens": 521,
+      "estimated_cost_usd": 0.000149
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_0905b2bb872826d80069b4c73e39c4819780633b9f0a9d2dbe",
+      "input_tokens": 189,
+      "output_tokens": 1055,
+      "total_tokens": 1244,
+      "estimated_cost_usd": 0.002157
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0663028cbdc54c760069b4c74a4e5c81938efc9b3f437ee411",
+      "input_tokens": 833,
+      "output_tokens": 1033,
+      "total_tokens": 1866,
+      "estimated_cost_usd": 0.000455
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0663028cbdc54c760069b4c7541618819382ae63cc30fe4692",
+      "input_tokens": 1734,
+      "output_tokens": 139,
+      "total_tokens": 1873,
+      "estimated_cost_usd": 0.000142
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0fe2e278c6edc0ee0069b4c755fab88194906894eca217f033",
+      "input_tokens": 1033,
+      "output_tokens": 1099,
+      "total_tokens": 2132,
+      "estimated_cost_usd": 0.000491
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0fe2e278c6edc0ee0069b4c75faf68819485c0d526fad83b25",
+      "input_tokens": 2000,
+      "output_tokens": 224,
+      "total_tokens": 2224,
+      "estimated_cost_usd": 0.00019
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_04598da23bf56fa70069b4c76269ac8190a1a3dba401925332",
+      "input_tokens": 1314,
+      "output_tokens": 938,
+      "total_tokens": 2252,
+      "estimated_cost_usd": 0.000441
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_04598da23bf56fa70069b4c76968a481908af9096d00d32e0c",
+      "input_tokens": 2120,
+      "output_tokens": 83,
+      "total_tokens": 2203,
+      "estimated_cost_usd": 0.000139
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0d1dfa9f27b5e3080069b4c76a8eb881948c0a6cc1bb601ae4",
+      "input_tokens": 1473,
+      "output_tokens": 1525,
+      "total_tokens": 2998,
+      "estimated_cost_usd": 0.000684
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0d1dfa9f27b5e3080069b4c774e3808194a5f017c2f19d6db0",
+      "input_tokens": 2865,
+      "output_tokens": 794,
+      "total_tokens": 3659,
+      "estimated_cost_usd": 0.000461
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0c40ac2d7f05cc350069b4c77b58e88194b30a5b37f0af78fd",
+      "input_tokens": 1677,
+      "output_tokens": 872,
+      "total_tokens": 2549,
+      "estimated_cost_usd": 0.000433
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0c40ac2d7f05cc350069b4c78616f88194991aaf1f497d4002",
+      "input_tokens": 2746,
+      "output_tokens": 862,
+      "total_tokens": 3608,
+      "estimated_cost_usd": 0.000482
+    },
+    {
+      "task_id": 1773455160499,
+      "task": "Set config.models.router to gpt-5-nano-2025-08-07 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_0802e4de6bd08f900069b4c78d75388194ac3be10da4f1407e",
+      "input_tokens": 2238,
+      "output_tokens": 171,
+      "total_tokens": 2409,
+      "estimated_cost_usd": 0.000901
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_07f80962584874c40069b4d2b8e6d88196af464ec2cfff5934",
+      "input_tokens": 160,
+      "output_tokens": 306,
+      "total_tokens": 466,
+      "estimated_cost_usd": 0.00013
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_044feeed3eea9d100069b4d2bbd9a08190aa7d3b3b41ccd398",
+      "input_tokens": 188,
+      "output_tokens": 978,
+      "total_tokens": 1166,
+      "estimated_cost_usd": 0.002003
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0b7a201771e6d1dc0069b4d2c81a848197946d9ec327bc9e6b",
+      "input_tokens": 774,
+      "output_tokens": 862,
+      "total_tokens": 1636,
+      "estimated_cost_usd": 0.000384
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0b7a201771e6d1dc0069b4d2cef0bc8197985475913ac496c1",
+      "input_tokens": 1833,
+      "output_tokens": 2508,
+      "total_tokens": 4341,
+      "estimated_cost_usd": 0.001095
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0456f3712058281f0069b4d2e16a348197ac4fe5ab702229b1",
+      "input_tokens": 2483,
+      "output_tokens": 2301,
+      "total_tokens": 4784,
+      "estimated_cost_usd": 0.001045
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0456f3712058281f0069b4d2f1dd9c8197bed84cb94376b5fa",
+      "input_tokens": 4640,
+      "output_tokens": 848,
+      "total_tokens": 5488,
+      "estimated_cost_usd": 0.000571
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0f11c840a84d010f0069b4d2f963a081979dd7c16e5334e299",
+      "input_tokens": 2652,
+      "output_tokens": 1893,
+      "total_tokens": 4545,
+      "estimated_cost_usd": 0.00089
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0f11c840a84d010f0069b4d306bd9081978c0940dba48421a4",
+      "input_tokens": 4401,
+      "output_tokens": 693,
+      "total_tokens": 5094,
+      "estimated_cost_usd": 0.000497
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_04d3242111d46a6f0069b4d30c17b0819484c6625f67f9dbd4",
+      "input_tokens": 2845,
+      "output_tokens": 963,
+      "total_tokens": 3808,
+      "estimated_cost_usd": 0.000527
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_09154da744dd9f380069b4d3138db48194b085cee8e898571c",
+      "input_tokens": 3078,
+      "output_tokens": 2280,
+      "total_tokens": 5358,
+      "estimated_cost_usd": 0.001066
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_09154da744dd9f380069b4d326ee3881949dce2b2fe2f3be22",
+      "input_tokens": 5555,
+      "output_tokens": 1367,
+      "total_tokens": 6922,
+      "estimated_cost_usd": 0.000825
+    },
+    {
+      "task_id": 1773458103014,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_032d6c8072d3f84b0069b4d331a6bc8193a4e76c8fbff9c6b9",
+      "input_tokens": 3077,
+      "output_tokens": 182,
+      "total_tokens": 3259,
+      "estimated_cost_usd": 0.001133
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0511dafd6ed238f50069b4d77c33d48190b257d66863a2c083",
+      "input_tokens": 160,
+      "output_tokens": 392,
+      "total_tokens": 552,
+      "estimated_cost_usd": 0.000165
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_065c0f56477630950069b4d7800320819093b1252ad3c12443",
+      "input_tokens": 186,
+      "output_tokens": 838,
+      "total_tokens": 1024,
+      "estimated_cost_usd": 0.001723
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_05d55c0f0180f7bb0069b4d78fe00c8194a4fb315d6ced1819",
+      "input_tokens": 679,
+      "output_tokens": 948,
+      "total_tokens": 1627,
+      "estimated_cost_usd": 0.000413
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_05d55c0f0180f7bb0069b4d7978b488194ab585ee895a25a90",
+      "input_tokens": 1484,
+      "output_tokens": 979,
+      "total_tokens": 2463,
+      "estimated_cost_usd": 0.000466
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_015feb152ee06cb60069b4d79fc4e081909446009602b6a5ee",
+      "input_tokens": 932,
+      "output_tokens": 515,
+      "total_tokens": 1447,
+      "estimated_cost_usd": 0.000253
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_015feb152ee06cb60069b4d7a40ca88190a2000a7ced0cb2ff",
+      "input_tokens": 1304,
+      "output_tokens": 650,
+      "total_tokens": 1954,
+      "estimated_cost_usd": 0.000325
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_099df7b2e72fa6dd0069b4d7aa803081938ae468d629c3fd02",
+      "input_tokens": 1083,
+      "output_tokens": 616,
+      "total_tokens": 1699,
+      "estimated_cost_usd": 0.000301
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_099df7b2e72fa6dd0069b4d7af9cdc819399b1776d2149c0ae",
+      "input_tokens": 1556,
+      "output_tokens": 493,
+      "total_tokens": 2049,
+      "estimated_cost_usd": 0.000275
+    },
+    {
+      "task_id": 1773459322473,
+      "task": "Set config.runtime.poll_seconds to 2 using the config tool only.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_05f286b41978c2d60069b4d7b360c88190827dc6ec1a83eb47",
+      "input_tokens": 1002,
+      "output_tokens": 514,
+      "total_tokens": 1516,
+      "estimated_cost_usd": 0.001279
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_09383a81da6189890069b4d7bd15e8819391cb1d851d63fdb8",
+      "input_tokens": 166,
+      "output_tokens": 555,
+      "total_tokens": 721,
+      "estimated_cost_usd": 0.00023
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_0c5f8acdc7d9602b0069b4d7c1374c81938d1d003a9982bce4",
+      "input_tokens": 196,
+      "output_tokens": 1304,
+      "total_tokens": 1500,
+      "estimated_cost_usd": 0.002657
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_092acf022f6f6de90069b4d7d275bc8196a6e8370822c802da",
+      "input_tokens": 1027,
+      "output_tokens": 304,
+      "total_tokens": 1331,
+      "estimated_cost_usd": 0.000173
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_092acf022f6f6de90069b4d7d57c3c81969aba2f32967e5722",
+      "input_tokens": 1347,
+      "output_tokens": 1860,
+      "total_tokens": 3207,
+      "estimated_cost_usd": 0.000811
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_02bf694374e3936d0069b4d7e366fc8194b35169405aca86d5",
+      "input_tokens": 1696,
+      "output_tokens": 1693,
+      "total_tokens": 3389,
+      "estimated_cost_usd": 0.000762
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0063af7bc3802ef70069b4d7f011f08197918ec142e02c4a20",
+      "input_tokens": 2153,
+      "output_tokens": 3333,
+      "total_tokens": 5486,
+      "estimated_cost_usd": 0.001441
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_06ca254102ed56290069b4d80726b48195a1a1871767d192d7",
+      "input_tokens": 3434,
+      "output_tokens": 1834,
+      "total_tokens": 5268,
+      "estimated_cost_usd": 0.000905
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_028b4ad73cfcc6cb0069b4d8146ae88197b04162fcbf9c6970",
+      "input_tokens": 3938,
+      "output_tokens": 2022,
+      "total_tokens": 5960,
+      "estimated_cost_usd": 0.001006
+    },
+    {
+      "task_id": 1773459384071,
+      "task": "Read /Users/chace/bot/config/policies.json and summarize what is currently allowed and blocked.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_071f701b2ee4e8d40069b4d8257e188195a5bd42f6a3190c0b",
+      "input_tokens": 4193,
+      "output_tokens": 380,
+      "total_tokens": 4573,
+      "estimated_cost_usd": 0.001808
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0bff69188b12df540069b4dd4f5b14819085ce843949936c7b",
+      "input_tokens": 168,
+      "output_tokens": 403,
+      "total_tokens": 571,
+      "estimated_cost_usd": 0.00017
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-mini",
+      "response_id": "resp_0d3c9123855f3ca10069b4dd52f4dc8190873a005ebaf39e24",
+      "input_tokens": 205,
+      "output_tokens": 1020,
+      "total_tokens": 1225,
+      "estimated_cost_usd": 0.002091
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0235a998bbea938b0069b4dd5f11c08195b83dc8cc4283bfe6",
+      "input_tokens": 909,
+      "output_tokens": 967,
+      "total_tokens": 1876,
+      "estimated_cost_usd": 0.000432
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0235a998bbea938b0069b4dd6561b88195b173dc8b0835bdae",
+      "input_tokens": 1760,
+      "output_tokens": 513,
+      "total_tokens": 2273,
+      "estimated_cost_usd": 0.000293
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0851a96fa58054300069b4dd6932a48196ba56c01c563065a4",
+      "input_tokens": 1417,
+      "output_tokens": 1036,
+      "total_tokens": 2453,
+      "estimated_cost_usd": 0.000485
+    },
+    {
+      "task_id": 1773460814288,
+      "task": "In /Users/chace/bot, inspect git status and report the current branch. Do not modify anything.",
+      "model": "gpt-5-nano-2025-08-07",
+      "response_id": "resp_0b45c3480a331b4b0069b4dd7194a48193b4c010938c571f18",
+      "input_tokens": 1569,
+      "output_tokens": 1163,
+      "total_tokens": 2732,
+      "estimated_cost_usd": 0.000544
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "allow_shell": true,
+  "shell_blocklist": [
+    "rm -rf /",
+    "shutdown",
+    "reboot",
+    "diskutil eraseDisk",
+    "mkfs",
+    "dd if=",
+    "sudo "
+  ],
+  "editable_roots": [
+    "/Users/chace/bot",
+    "/Users/chace/Projects"
+  ],
+  "allow_notifications": true,
+  "allow_email_drafts": false,
+  "allow_email_send": false,
+  "allow_sms_send": false,
+  "allow_git_push": false,
+  "allow_git_pr": false,
+  "allowed_repos": [
+    "/Users/chace/bot/workspaces"
+  ],
+  "allow_git_status": true,
+  "allow_git_branch": true,
+  "allow_git_commit": true
+}

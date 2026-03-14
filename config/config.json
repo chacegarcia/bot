@@ -1,0 +1,38 @@
+{
+  "models": {
+    "router": "gpt-5-nano-2025-08-07",
+    "planner": "gpt-5-mini",
+    "worker_simple": "gpt-5-nano-2025-08-07",
+    "worker_code": "gpt-5.4",
+    "reviewer": "gpt-5-mini"
+  },
+  "pricing": {
+    "gpt-5-nano-2025-08-07": {
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.4
+    },
+    "gpt-5.4": {
+      "input_per_1m": 1.25,
+      "output_per_1m": 10.0
+    },
+    "gpt-5-mini": {
+      "input_per_1m": 0.25,
+      "output_per_1m": 2.0
+    }
+  },
+  "runtime": {
+    "poll_seconds": 2,
+    "max_turns_per_task": 8,
+    "max_tool_calls_per_turn": 6,
+    "default_workspace": "/Users/chace/bot/workspaces",
+    "log_traces": true
+  },
+  "config": {
+    "models": {
+      "router": "gpt-5-nano-2025-08-07"
+    },
+    "runtime": {
+      "poll_seconds": 2
+    }
+  }
+}
